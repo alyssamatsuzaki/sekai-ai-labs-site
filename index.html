@@ -1,1 +1,57 @@
-<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>&nbsp;</title></title>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAIL — Sekai Artificial Intelligence Labs</title>
+<meta name="description" content="SAIL is building a way for AI teams to license experimental data from research labs and test world models against physical measurements.">
+<link rel="canonical" href="https://sekai-ai-labs.tech/">
+<style>
+*{box-sizing:border-box}html{background:#15110f;color:#f8efe2;scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#ffbb85}header,footer,nav,.caption{display:flex;align-items:center;justify-content:space-between;gap:2em}header,footer,section{padding:0 6vw}header{height:88px;border-bottom:1px solid #ffffff26}.logo{display:flex;align-items:center;gap:12px;letter-spacing:.16em;font-size:21px;font-weight:bold}nav,footer{font-size:14px}.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:calc(100svh - 88px);padding-block:90px;background:radial-gradient(ellipse at 80% 55%,#502817,transparent 50%);overflow:hidden}canvas{position:absolute;right:-3%;width:61%;height:100%;z-index:-1;top:0;mask-image:linear-gradient(90deg,transparent,#000 25%)}.caption{position:absolute;bottom:25px;right:6vw}small,.caption,button{font:11px/1.6 monospace;text-transform:uppercase;letter-spacing:.12em;color:#efae80}button{border:0;background:none;cursor:pointer;padding:10px;color:inherit}h1,h2,h3{font:normal clamp(55px,6.7vw,125px)/.99 Georgia,serif;letter-spacing:-.055em;margin:28px 0}em{color:#ffbd8a}p{color:#d2c6bb;max-width:46ch;font-size:clamp(17px,1.35vw,22px)}.cta{display:inline-flex;background:#ffd0a6;color:#21140b;padding:14px 23px;border-radius:30px;gap:30px;margin-top:18px;font-size:15px}.cta:hover{background:#fff0df;color:#21140b}section+section{padding-block:8vw;border-top:1px solid #ffffff29}h2{font-size:clamp(42px,5vw,85px);max-width:21ch}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:55px}article{border-top:1px solid #73513b;padding-top:24px}h3{font-size:32px;letter-spacing:-.03em}article p,footer{font-size:16px}#pilot{background:#eee5d8;color:#241910;display:grid;grid-template-columns:1fr 1fr;gap:6vw}#pilot p,#pilot small{color:#583c2b}#pilot a{border-bottom:1px solid;padding-bottom:4px}#pilot a:hover{color:#97421d}footer{padding-block:35px;font-size:13px}
+@media(max-width:760px){header{height:70px}nav{gap:16px;font-size:13px}.logo{font-size:17px;gap:5px}.hero{align-items:start;padding:54px 6vw 315px;min-height:0}canvas{width:115%;height:355px;top:auto;bottom:0;right:-5%;mask-image:linear-gradient(transparent,#000 20%)}h1{font-size:clamp(43px,10.6vw,73px)}.caption{bottom:6px;font-size:9px}small{font-size:10px}.cols,#pilot{grid-template-columns:1fr}section+section{padding-block:65px}footer{flex-wrap:wrap;gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body id="top">
+<header><a class="logo" href="#top"><svg width="30" height="32" viewBox="0 0 30 32" aria-hidden="true"><path fill="#ffb880" d="M21 1Q5 21 1 26L16 23Z M23 6L19 23L29 26Z M1 28H29L8 31Z"/></svg>SAIL</a>
+<nav><a href="#product">Product</a><a href="#pilot">Pilot</a><a href="mailto:alyssamatsuzaki@gmail.com?subject=SAIL%20inquiry">Contact ↗</a></nav></header>
+<main><section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div><small>Sekai Artificial Intelligence Labs</small>
+<h1>Scientific data<br>for <em>world models.</em></h1>
+<p>SAIL is building a way for AI teams to license experimental data from research labs and test their predictions against physical measurements.</p>
+<a class="cta" href="#pilot">Explore the first pilot <span>↓</span></a></div>
+<div class="caption">Fig. 01 &nbsp; / &nbsp; Simulated surface <button type="button">Pause Ⅱ</button></div>
+</section>
+<section id="product"><small>01 &nbsp; / &nbsp; Product in development</small>
+<h2>From a lab recording to a model test.</h2>
+<div class="cols">
+<article><small>01</small><h3>Define the prediction</h3><p>An AI team specifies what its model should predict, which inputs it can use and how much error matters.</p></article>
+<article><small>02</small><h3>Prepare the records</h3><p>SAIL would work with the lab to check calibration, align recordings and document which uses the institution permits.</p></article>
+<article><small>03</small><h3>Test on unseen trials</h3><p>The team compares predictions with measurements from experiments held out of training, using the same error metric for each model.</p></article>
+</div></section>
+<section id="pilot"><div><small>02 &nbsp; / &nbsp; Proposed pilot</small><h2>Can a model predict how a vessel bends?</h2></div>
+<div><p>In a benchtop experiment, cameras record a flexible vessel replica as a device is pulled through it.</p><p>Given the starting shape and the device motion, a model would predict where the vessel moves. The test would compare that prediction with measured displacement across the vessel over time.</p>
+<p>We’re looking for research labs and AI teams interested in designing this evaluation.</p>
+<a href="mailto:alyssamatsuzaki@gmail.com?subject=SAIL%20pilot">Discuss a pilot ↗</a></div></section></main>
+<footer><span>Sekai Artificial Intelligence Labs</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),button=document.querySelector('button');
+let running=!matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,last=0,w,h,frame;
+function draw(){
+ ctx.clearRect(0,0,w,h);
+ const size=Math.min(w,h*1.12);
+ for(let row=0;row<=100;row++){
+  const v=row/100;
+  ctx.beginPath();
+  for(let col=0;col<=130;col++){
+   const u=col/130;
+   const x=w*.5+size*((u-.5)*(.42+.63*v)+.20*Math.cos(v*3.7)+.045*Math.sin(6*u+t+v*3));
+   const y=h*.49+size*((v-.5)*.67+.125*Math.sin(u*5+v*4+t*.55)+.058*Math.sin(8*u-4*v+t)+.13*(u-.5));
+   ctx.lineTo(x,y);
+   if(col%3===0){ctx.fillStyle='rgba(255,211,151,'+(.36+.32*Math.cos(u*8+v*3+t))+')';ctx.fillRect(x,y,1.35,1.35)}
+  }
+  ctx.strokeStyle='rgba(255,156,86,'+(.32+.22*Math.sin(v*12+t)+.17*v)+')';ctx.lineWidth=.8;ctx.stroke();
+ }
+}
+function resize(){w=canvas.clientWidth;h=canvas.clientHeight;let d=Math.min(devicePixelRatio,2);canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);draw()}
+function tick(now){if(now-last>40){t+=Math.min(now-last,80)*.00038;last=now;draw()}frame=requestAnimationFrame(tick)}
+function sync(){cancelAnimationFrame(frame);button.textContent=running?'Pause Ⅱ':'Play ▷';if(running)frame=requestAnimationFrame(tick)}
+button.onclick=()=>{running=!running;sync()};addEventListener('resize',resize);resize();sync();
+</script></body></html>
